@@ -1,0 +1,10 @@
+POST http://localhost:8080/events
+Content-Type:  application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3RAdGVzdC5jb20iLCJleHAiOjE3NjUzMjk4MDcsInVzZXJfaWQiOjF9.CwX9kU0wFVxT19Rio4Oa6D8lSKJJSw0nq-swtQxotmc
+
+{
+    "name":        "Ko KO",
+    "description": "This is Test", 
+    "location":    "Lonodn",
+    "date_time":   "2025-01-01T15:30:00.000Z"
+}
